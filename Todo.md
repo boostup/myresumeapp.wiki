@@ -1,2 +1,2 @@
-[x] POC sunEditor
-[ ] POC formik
+* [x] POC sunEditor
+* [ ] POC formik
