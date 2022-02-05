@@ -1,2 +1,2 @@
 * [x] POC sunEditor
-* [ ] POC formik
+* [ ] POC formik (https://formik.org/docs/tutorial)
