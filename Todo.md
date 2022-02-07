@@ -7,4 +7,5 @@
 * [ ] How to read dir and files - compatible with NextJS & Vercel - custom Back end API (ie `[app root dir]/pages/api/readfiles.js`) (https://medium.com/@boris.poehland.business/next-js-api-routes-how-to-read-files-from-directory-compatible-with-vercel-5fb5837694b9)
 * [ ] API for autocompleting Job Title field (personalDetails.wantedJobTitle)
 * [ ] PDFJS Express: React PDF Viewer package on steroids (https://pdfjs.express/documentation/get-started/manually)
+* [ ] Tracking Scroll Position With React Hooks - DEV Community (https://dev.to/n8tb1t/tracking-scroll-position-with-react-hooks-3bbj)
 
