@@ -1,4 +1,3 @@
-* [x] POC sunEditor
 * [ ] POC formik (https://formik.org/docs/tutorial)
 * [ ] POC formik-json -> for json schema-based form generation for react
 * [ ] POC Redirect / Route change white flash (https://theodorusclarence.com/blog/nextjs-redirect-no-flashing#2-using-full-page-loader--not-authenticated-blocked-component)
@@ -12,3 +11,8 @@
 * [ ] Generate a menu based on the files in the pages directory in Next.js (https://stackoverflow.com/questions/63692392/how-to-generate-a-menu-based-on-the-files-in-the-pages-directory-in-next-js)
 * [ ] <PDFDownloadLink /> (https://react-pdf.org/advanced#on-the-fly-rendering)
 
+***
+Done
+***
+* [x] ~~POC sunEditor~~
+* [x] ~~Hide scroll bars but keep functionality (https://www.w3schools.com/howto/howto_css_hide_scrollbars.asp)~~
