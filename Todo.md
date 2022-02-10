@@ -9,4 +9,5 @@
 * [ ] API for autocompleting Job Title field (personalDetails.wantedJobTitle)
 * [ ] PDFJS Express: React PDF Viewer package on steroids (https://pdfjs.express/documentation/get-started/manually)
 * [ ] Tracking Scroll Position With React Hooks - DEV Community (https://dev.to/n8tb1t/tracking-scroll-position-with-react-hooks-3bbj)
+* [ ] Generate a menu based on the files in the pages directory in Next.js (https://stackoverflow.com/questions/63692392/how-to-generate-a-menu-based-on-the-files-in-the-pages-directory-in-next-js)
 
