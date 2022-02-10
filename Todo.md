@@ -1,3 +1,4 @@
+* [ ] Display PDF via Canvas (https://codesandbox.io/s/9o9ywwn2vr)
 * [ ] POC formik (https://formik.org/docs/tutorial)
 * [ ] POC formik-json -> for json schema-based form generation for react
 * [ ] POC Redirect / Route change white flash (https://theodorusclarence.com/blog/nextjs-redirect-no-flashing#2-using-full-page-loader--not-authenticated-blocked-component)
