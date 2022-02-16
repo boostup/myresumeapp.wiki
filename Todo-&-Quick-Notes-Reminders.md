@@ -11,7 +11,8 @@
 * [ ] Tracking Scroll Position With React Hooks - DEV Community (https://dev.to/n8tb1t/tracking-scroll-position-with-react-hooks-3bbj)
 * [ ] Generate a menu based on the files in the pages directory in Next.js (https://stackoverflow.com/questions/63692392/how-to-generate-a-menu-based-on-the-files-in-the-pages-directory-in-next-js)
 * [ ] <PDFDownloadLink /> (https://react-pdf.org/advanced#on-the-fly-rendering)
-* [ ] Create Material UI TextField variants (https://medium.com/@victorgonz96/create-material-ui-textfield-variants-2616b673cce0)
+* [ ] How to create Material UI TextField variants (https://medium.com/@victorgonz96/create-material-ui-textfield-variants-2616b673cce0)
+* [ ] Use blockchain as repository instead of localStorage ?
 
 ***
 Done
