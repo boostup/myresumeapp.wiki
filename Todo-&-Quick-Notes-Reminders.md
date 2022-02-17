@@ -13,6 +13,7 @@
 * [ ] <PDFDownloadLink /> (https://react-pdf.org/advanced#on-the-fly-rendering)
 * [ ] How to create Material UI TextField variants (https://medium.com/@victorgonz96/create-material-ui-textfield-variants-2616b673cce0)
 * [ ] Use blockchain as repository instead of localStorage ?
+* [ ] How to create global CSS vars (When NextJS complains about :root{} as being impure CSS [Think in modules])  (https://github.com/vercel/next.js/discussions/17089)
 
 ***
 Done
