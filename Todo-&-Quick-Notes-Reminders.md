@@ -1,3 +1,4 @@
+* [ ] Look fir @Todo in the code for things to do if you get boared ;)
 * [ ] Display PDF via Canvas (https://codesandbox.io/s/9o9ywwn2vr)
 * [ ] POC formik (https://formik.org/docs/tutorial)
 * [ ] POC formik-json -> for json schema-based form generation for react
