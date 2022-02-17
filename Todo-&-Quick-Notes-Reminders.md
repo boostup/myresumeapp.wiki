@@ -15,7 +15,7 @@
 * [ ] How to create Material UI TextField variants (https://medium.com/@victorgonz96/create-material-ui-textfield-variants-2616b673cce0)
 * [ ] Use blockchain as repository instead of localStorage ?
 * [ ] How to create global CSS vars (When NextJS complains about :root{} as being impure CSS [Think in modules])  (https://github.com/vercel/next.js/discussions/17089)
-
+* [ ] How to avoid prop drilling (https://medium.com/swlh/avoid-prop-drilling-with-react-context-a00392ee3d8)
 ***
 Done
 ***
