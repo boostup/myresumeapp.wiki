@@ -18,6 +18,8 @@
 * [ ] How to avoid prop drilling (https://medium.com/swlh/avoid-prop-drilling-with-react-context-a00392ee3d8)
 * [ ] material ui textfield maxlength (https://www.codegrepper.com/code-examples/javascript/material+ui+textfield+max+length)
 * [ ] Route cancellation / Do something before page navigates out (https://github.com/vercel/next.js/issues/2476#issuecomment-563190607)
+* [ ] Loading image with placeholder while image loads (https://stackblitz.com/github/vercel/next.js/tree/canary/examples/image-component?file=pages%2Fshimmer.js)
+* [ ] How to capture an image from a DOM element with javascript | Our Code World (https://ourcodeworld.com/articles/read/38/how-to-capture-an-image-from-a-dom-element-with-javascript)
 
 
 ***
