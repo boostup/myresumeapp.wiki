@@ -17,6 +17,7 @@
 * [ ] How to create global CSS vars (When NextJS complains about :root{} as being impure CSS [Think in modules])  (https://github.com/vercel/next.js/discussions/17089)
 * [ ] How to avoid prop drilling (https://medium.com/swlh/avoid-prop-drilling-with-react-context-a00392ee3d8)
 * [ ] material ui textfield maxlength (https://www.codegrepper.com/code-examples/javascript/material+ui+textfield+max+length)
+* [ ] Route cancellation / Do something before page navigates out (https://github.com/vercel/next.js/issues/2476#issuecomment-563190607)
 
 
 ***
