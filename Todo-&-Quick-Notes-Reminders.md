@@ -27,6 +27,8 @@
     * Examples (https://stackblitz.com/github/vercel/next.js/tree/canary/examples/image-component?file=pages%2Fshimmer.js)
     * Basic Features: Image Optimization (https://nextjs.org/docs/basic-features/image-optimization)
 
+* Programmatic file upload (https://betterprogramming.pub/upload-files-to-next-js-with-api-routes-839ce9f28430)
+
 ***
 Done
 ***
