@@ -20,6 +20,7 @@
 * [ ] Route cancellation / Do something before page navigates out (https://github.com/vercel/next.js/issues/2476#issuecomment-563190607)
 * [ ] Loading image with placeholder while image loads (https://stackblitz.com/github/vercel/next.js/tree/canary/examples/image-component?file=pages%2Fshimmer.js)
 * [ ] How to capture an image from a DOM element with javascript | Our Code World (https://ourcodeworld.com/articles/read/38/how-to-capture-an-image-from-a-dom-element-with-javascript)
+* [ ] pdf-thumbnail: npm package to create the preview of a pdf file (https://github.com/nicofuccella/pdf-thumbnail_
 
 
 ***
