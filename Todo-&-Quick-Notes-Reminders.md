@@ -22,6 +22,10 @@
 * [ ] How to capture an image from a DOM element with javascript | Our Code World (https://ourcodeworld.com/articles/read/38/how-to-capture-an-image-from-a-dom-element-with-javascript)
 * [ ] pdf-thumbnail: npm package to create the preview of a pdf file (https://github.com/nicofuccella/pdf-thumbnail_
 
+* About Next images : images are already being optimized, which is why the next/Image component requires a mandatory size !!!  There is an entire system to optimize images included in Next JS (See examples)
+    * next/image | (https://nextjs.org/docs/api-reference/next/image)
+    * Examples (https://stackblitz.com/github/vercel/next.js/tree/canary/examples/image-component?file=pages%2Fshimmer.js)
+    * Basic Features: Image Optimization (https://nextjs.org/docs/basic-features/image-optimization)
 
 ***
 Done
