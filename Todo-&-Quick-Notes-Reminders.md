@@ -29,6 +29,36 @@
 
 * Programmatic file upload (https://betterprogramming.pub/upload-files-to-next-js-with-api-routes-839ce9f28430)
 
+Route cancellation · Issue #2476 · vercel/next.js
+https://github.com/vercel/next.js/issues/2476
+
+Simple Nextjs File Upload — Backend API
+https://gist.github.com/agmm/da47a027f3d73870020a5102388dd820
+
+Simple React File Upload
+https://gist.github.com/AshikNesin/e44b1950f6a24cfcd85330ffc1713513
+
+Upload Files to Next.js With API Routes | by Robert S (codeBelt) | Better Programming
+https://betterprogramming.pub/upload-files-to-next-js-with-api-routes-839ce9f28430
+
+Window btoa() Method
+https://www.w3schools.com/jsref/met_win_btoa.asp
+
+javascript - How can I send a binary data (blob) using fetch and FormData? - Stack Overflow
+https://stackoverflow.com/questions/48447550/how-can-i-send-a-binary-data-blob-using-fetch-and-formdata
+
+bluebird Tutorial => Converting a whole NodeJS module at once
+https://riptutorial.com/bluebird/example/20057/converting-a-whole-nodejs-module-at-once
+
+[Solved] react Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object.
+https://lifesaver.codes/answer/element-type-is-invalid-expected-a-string-for-built-in-components-or-a-class-function-for-composite-components-but-got-object-13445
+
+Differences between formidable callbacks, events and promisified formidable while uploading files | by Teresa Chen | Medium
+https://medium.com/@teresaxfc/compare-three-ways-when-uploading-files-using-formidable-and-bluebird-602492068e17
+
+You can `import {readFile} from 'fs/promises'` in Node and it works as you'd ... |https://news.ycombinator.com/item?id=24871326
+
+
 ***
 Done
 ***
